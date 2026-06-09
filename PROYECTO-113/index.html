@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ay"> <!-- Lang="ay" indica Idioma Aymara -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aymara - Libro para Niños</title>
+    
+    <!-- Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Fuente  -->
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Iconos de Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--  CSS -->
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER  -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio"><i class="bi bi-backpack3-fill"></i> AYMARA PANKA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="#inicio">INICIO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#colores">COLORES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#animales">ANIMALES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#numeros">NUMEROS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#juego">PRUEBA TU CONOCIMIENTO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">CONTACTANOS</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--  CARRUSEL -->
+    <header id="inicio" class="container my-4">
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="img/img1.jpg" class="d-block w-100 imagen-carousel" alt="Aprende Aymara">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Kamisaki! <i class="bi bi-emoji-laughing"></i> (¡Hola!)</h2>
+                        <p>Aprendamos Aymara juntos</p>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="img/img2.jpg" class="d-block w-100 imagen-carousel" alt="La Naturaleza">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Pachamama <i class="bi bi-globe-americas"></i> (Madre Tierra)</h2>
+                        <p>Nuestra tierra es hermosa</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </header>
+   
+    <!-- COLORES -->
+    <section id="colores" class="container my-5 ">
+        <h2 class="titulo-seccion"><i class="bi bi-palette-fill"></i> Saminaka (Colores)</h2>
+        <div class="row text-center">
+            <div class="col-6 col-md-3 mb-3">
+                <div class="card tarjeta color-rojo">
+                    <img src="img/rojo.jpg" class="card-img-top" alt="Rojo">
+                    <div class="card-body">
+                        <h3>wila</h3>
+                        <p class="texto-espanol">(Rojo)</p>
+                        <audio controls style="width: 100%; margin-top: 10px;">
+                            <source src="audio/rojo.mpeg" >
+                        </audio>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+                <div class="card tarjeta color-azul">
+                    <img src="img/azul.jpg" class="card-img-top" alt="Azul">
+                    <div class="card-body">
+                        <h3>larama</h3>
+                        <p class="texto-espanol">(Azul)</p>
+                        <audio controls style="width: 100%; margin-top: 10px;">
+                            <source src="audio/azul.mpeg" >
+                        </audio>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+                <div class="card tarjeta color-amarillo">
+                    <img src="img/amarillo.jpg" class="card-img-top" alt="Amarillo">
+                    <div class="card-body">
+                        <h3>Qillu</h3>
+                        <p class="texto-espanol">(Amarillo)</p>
+                        <audio controls style="width: 100%; margin-top: 10px;">
+                            <source src="audio/amarillo.mpeg" >
+                        </audio>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+                <div class="card tarjeta color-verde">
+                    <img src="img/verde.jpg" class="card-img-top" alt="Verde">
+                    <div class="card-body">
+                        <h3>Ch'uxña</h3>
+                        <p class="texto-espanol">(Verde)</p>
+                        <audio controls style="width: 100%; margin-top: 10px;">
+                            <source src="audio/verde.mpeg" >
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANIMALES -->
+    <section id="animales" class="container my-5 ">
+        <h2 class="titulo-seccion"><i class="bi bi-bluesky"></i> Animales </h2>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="card tarjeta">
+                    <img src="img/perro.jpg" class="card-img-top" alt="Perro">
+                    <div class="card-body text-center">
+                        <h3>Anu</h3>
+                        <p> (Perro)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card tarjeta">
+                    <img src="img/gato.jpg" class="card-img-top" alt="Gato">
+                    <div class="card-body text-center">
+                        <h3>Phisi</h3>
+                        <p>(Gato)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card tarjeta">
+                    <img src="img/llama.jpg" class="card-img-top" alt="Llama">
+                    <div class="card-body text-center">
+                        <h3>Qarwa</h3>
+                        <p>(Llama)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  NUMEROS -->
+    <section id="numeros" class="container my-5 ">
+        <h2 class="titulo-seccion"><i class="bi bi-calculator"></i> Numeros</h2>
+        <div class="row text-center">
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>1</h3>
+                    <p>Maya</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>2</h3>
+                    <p>Paya</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>3</h3>
+                    <p>Kimsa</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>4</h3>
+                    <p>Pusi</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>5</h3>
+                    <p>Phisqa</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>6</h3>
+                    <p>Suxta</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>7</h3>
+                    <p>Paqallqu</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>8</h3>
+                    <p>kimsaqallqu</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>9</h3>
+                    <p>Llatunka</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>10</h3>
+                    <p>Tunka</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>11</h3>
+                    <p>Tunka Mayani</p>
+                </div>
+            </div>
+            <div class="col-4 col-md-2 mb-2">
+                <div class="card tarjeta-numero">
+                    <h3>12</h3>
+                    <p>Tunka Payani</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- JUEGO -->
+    <section id="juego" class="container my-5">
+    <div class="row justify-content-center align-items-center">
+         <h2 class="titulo-seccion"><i class="bi bi-controller"></i> Jugemos!!</h2>
+        <div class="col-md-6 text-center mb-4 mb-md-0">
+            <img src="img/juego.jpg" 
+                 alt="Imagen de Contacto" 
+                 class="img-fluid rounded shadow" 
+                 style="max-width: 100%; height: auto; object-fit: cover;">
+        </div>
+        <div class="col-md-6">
+            <div class="juego-contenedor mx-auto">
+                <h2 class="text-center mb-4">Aprendamos las Palabras</h2>
+                <p class="text-center text-muted">Traduce del Español al Aymara</p>
+                <div id="pregunta-texto" class="pregunta">Cargando...</div>
+                <div id="opciones"></div>
+                <div id="resultado-final" class="mt-4" style="display: none;">
+                    <div class="resultado" id="texto-resultado"></div>
+                    <button class="btn btn-primary w-100 mt-3" onclick="reiniciar()">Volver a jugar</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- FORMULARIO  -->
+    <section id="contacto" class="container my-5 formulario-seccion">
+        <div class="row justify-content-center">
+             <h2 class="titulo-seccion"><i class="bi bi-person-circle"></i> Contactanos</h2>
+            <div class="col-md-6 mb-4 mb-md-0">
+               
+                <form id="formularioAymara" class="p-4 bg-white rounded shadow">
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre(suti)</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre..." required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Correo Electronico</label>
+                        <input type="email" class="form-control" id="correo" placeholder="correo@ejemplo.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe un mensaje..."></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-enviar"> Enviar</button>
+                    </div>
+                </form>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="img/contacto.jpg" 
+                            alt="Imagen de Contacto" 
+                            class="img-fluid rounded shadow" 
+                            style="max-width: 100%; height: auto; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+
+    <!--  FOOTER  -->
+<footer class="py-5 mt-5">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+
+            <div class="col-md-4 text-center text-md-start">
+                <h2 class="footer-logo mb-2"><i class="bi bi-moon-stars-fill"></i> PHAXSI</h2>
+                <p class="mb-1 text-white-50 fs-5">¡Yatiqañani Aymara!</p>
+                <p class="text-white-50 small">Aprendamos aymara de forma facil, divertida y cantando.</p>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <h5 class="text-warning fw-bold mb-3"><i class="bi bi-bookmark-star-fill"></i> Paginas del Libro</h5>
+                <div class="footer-enlaces d-flex flex-wrap justify-content-center gap-3">
+                    <a href="#inicio" class="badge-enlace text-white">Inicio</a>
+                    <a href="#colores" class="badge-enlace text-white">Colores</a>
+                    <a href="#animales" class="badge-enlace text-white">Animales</a>
+                    <a href="#numeros" class="badge-enlace text-white">Numeros</a>
+                    <a href="#juego" class="badge-enlace text-white">¡Jugar!</a>
+                </div>
+            </div>
+
+            <div class="col-md-4 text-center text-md-end">
+                <div class="despedida-box p-3 rounded-4">
+                    <h4 class="fw-bold text-white mb-1">¡Jikisiñkama! <i class="bi bi-emoji-smile-fill text-warning"></i></h4>
+                    <p class="small text-white-50 mb-0">(¡Hasta la proxima!)</p>
+                </div>
+            </div>
+            
+        </div>
+        
+        <hr class="border-secondary my-4">
+        
+        <div class="row">
+            <div class="col text-center">
+                <p class="small text-white-50 mb-0">&copy; 2026 PHAXSI - Hecho con <i class="bi bi-heart-fill text-danger"></i> para niños de todo el mundo.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Nuestro JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>

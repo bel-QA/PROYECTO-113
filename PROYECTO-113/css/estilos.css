@@ -1,0 +1,309 @@
+
+body {
+    font-family: 'Comic Neue', cursive;
+    background-color: #E3F2FD; 
+    color: #1565C0; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #0D47A1; 
+    font-weight: bold;
+}
+
+p {
+    color: #1976D2;
+}
+
+/*   NAVBAR */
+.navbar {
+    background: linear-gradient(135deg, #1565C0, #42A5F5); 
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(21, 101, 192, 0.3);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 1.1rem;
+    margin: 0 10px;
+    padding: 8px 15px !important;
+    border-radius: 20px;
+  
+}
+
+.nav-link:hover {
+    background-color: rgba(255,255,255,0.3);
+    transform: scale(1.05);
+}
+
+.nav-link.active {
+    background-color: rgba(255,255,255,0.2);
+    font-weight: bold;
+}
+
+/*   CARRUSEL  */
+.imagen-carousel {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 0 0 20px 20px;
+}
+
+.carousel-caption {
+    background: rgba(21, 101, 192, 0.8); 
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.carousel-caption h2 {
+    color: #BBDEFB; 
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.carousel-caption p {
+    color: white;
+    font-size: 1.2rem;
+}
+/*SECCION FAMILIA*/
+
+/* SECCIONES DEL LIBRO */
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #42A5F5;
+    display: inline-block;
+    width: 100%;
+}
+
+/* TARJETAS  */
+.tarjeta {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: white;
+    box-shadow: 0 3px 10px rgba(21, 101, 192, 0.15);
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(21, 101, 192, 0.3);
+}
+
+.tarjeta img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.tarjeta h3 {
+    margin: 10px 0;
+    font-size: 1.5rem;
+    color: #1565C0;
+}
+
+.tarjeta .card-body {
+    padding: 15px;
+}
+
+.texto-espanol {
+    font-size: 0.9rem;
+    color: #64B5F6;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+.color-rojo { border-top: 5px solid #E57373; } 
+.color-azul { border-top: 5px solid #42A5F5; }  
+.color-amarillo { border-top: 5px solid #FFD54F;} 
+.color-verde { border-top: 5px solid #81C784; } 
+
+/* BOTONES*/
+.btnsonido {
+    background: linear-gradient(135deg, #42A5F5, #1976D2);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btnsonido:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(66, 165, 245, 0.4);
+    color: white;
+    background: linear-gradient(135deg, #1976D2, #0D47A1);
+}
+
+.btn-enviar {
+    background: linear-gradient(135deg, #66BB6A, #43A047);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(102, 187, 106, 0.4);
+}
+
+/* TARJETAS DE NUMEROS*/
+.tarjeta-numero {
+    background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+    border-radius: 15px;
+    padding: 2 0px 10px;
+    transition: all 0.3s ease;
+    border: 2px solid #42A5F5;
+}
+
+.tarjeta-numero:hover {
+    transform: scale(1.1);
+    background: #42A5F5;
+    color: white;
+}
+
+.tarjeta-numero h3 {
+    font-size: 2rem;
+    margin: 0;
+    color: #1565C0;
+}
+
+.tarjeta-numero:hover h3 {
+    color: white;
+}
+
+.tarjeta-numero p {
+    margin: 5px 0 0 0;
+    font-weight: bold;
+}
+
+/*    FORMULARIO*/
+.formulario-seccion {
+    background: linear-gradient(180deg, #E3F2FD, #FFFFFF);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.formulario-seccion h2 {
+    color: #1565C0;
+}
+
+.form-control {
+    border: 2px solid #90CAF9;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #42A5F5;
+    box-shadow: 0 0 10px rgba(66, 165, 245, 0.3);
+}
+
+.form-select {
+    border: 2px solid #90CAF9;
+    border-radius: 10px;
+}
+
+/* FOOTER*/
+footer {
+    background: linear-gradient(135deg, #2069d7, #5494dd);
+    color: white;
+    padding: 40px 0 20px 0;
+    margin-top: 50px;
+}
+
+footer p {
+    color: #BBDEFB;
+    margin: 5px 0;
+}
+
+footer .small {
+    color: #083356;
+    font-size: 0.8rem;
+    margin-top: 20px;
+    border-top: 1px solid #010a12;
+    padding-top: 20px;
+}
+/* juego */
+ .juego-contenedor {
+            max-width: 500px;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        .pregunta {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0d6efd;
+        }
+        .opcion-btn {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 10px;
+            font-size: 18px;
+            border: 2px solid #dee2e6;
+            border-radius: 10px;
+            background: white;
+            cursor: pointer;
+            text-align: left;
+            transition: 0.2s;
+        }
+        .opcion-btn:hover {
+            background-color: #f8f9fa;
+            border-color: #adb5bd;
+        }
+        /* Colores cuando aciertas o fallas */
+        .correcto {
+            background-color: #d1e7dd !important;
+            border-color: #198754 !important;
+            color: #198754;
+        }
+        .incorrecto {
+            background-color: #f8d7da !important;
+            border-color: #dc3545 !important;
+            color: #dc3545;
+        }
+        .resultado {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+/* RESPONSIVE  */
+@media (max-width: 768px) {
+    .imagen-carousel {
+        height: 250px;
+    }
+    
+    .carousel-caption h2 {
+        font-size: 1.5rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    
+    .tarjeta {
+        margin-bottom: 20px;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+}
